@@ -1,6 +1,6 @@
 # CBM Parts
 
-Catálogo de autopeças com busca por veículo e painel de administrador. Feito para a loja de um colega, ainda em teste: visual, textos e produtos não foram fechados com o dono.
+Catálogo de autopeças com busca por veículo e painel de administrador. Feito para a loja de um amigo e já entregue. A loja começa a usar em 2027, e até lá o catálogo no ar tem só peças de exemplo.
 
 **Protótipo no ar:** https://cbm-parts-prototipo-xandedev.pages.dev/ (painel em `/admin/`)
 
@@ -51,4 +51,4 @@ Protótipo em teste, com 4 peças de exemplo sem preço no banco de produção. 
 
 ## Como foi feito
 
-Desenvolvido por mim com apoio do Claude Code. Eu defini os requisitos (busca por carro, login, painel para a loja), testei e ajustei o que a IA gerou. Não escrevi o código à mão do zero. As fotos de exemplo são do Wikimedia Commons, com créditos em `public/creditos.html`.
+Feito com o Claude Code. Eu defini os requisitos (busca por carro, login, painel para a loja), testei e ajustei cada parte até funcionar. As fotos de exemplo são do Wikimedia Commons, com créditos em `public/creditos.html`.
